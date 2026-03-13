@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formularios</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<button class="menu-toggle">☰</button>
+<nav>
+<ul class="menu">
+<li><a href="index.html#titulos">Títulos</a></li>
+<li><a href="index.html#tipos">Tipos</a></li>
+<li><a href="listas.html">Listas</a></li>
+<li><a href="formularios.html">Formularios</a></li>
+<li><a href="tablas.html">Tablas</a></li>
+<li><a href="multimedia.html">Multimedia</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section>
+
+<h3>Tipos de Input</h3>
+
+<p>Estos son algunos tipos de input que existen en HTML:</p>
+
+<ul>
+<li><strong>text</strong> - Campo de texto simple</li>
+<li><strong>email</strong> - Campo para correos electrónicos</li>
+<li><strong>password</strong> - Campo que oculta lo que escribes</li>
+<li><strong>number</strong> - Campo para números</li>
+<li><strong>date</strong> - Selector de fechas</li>
+<li><strong>radio</strong> - Permite elegir una sola opción</li>
+<li><strong>checkbox</strong> - Permite elegir varias opciones</li>
+<li><strong>file</strong> - Permite subir archivos</li>
+<li><strong>submit</strong> - Botón para enviar formulario</li>
+</ul>
+
+</section>
+
+<section>
+
+<h3>Etiquetas importantes</h3>
+
+<dl>
+
+<dt>form</dt>
+<dd>Es el contenedor principal del formulario.</dd>
+
+<dt>label</dt>
+<dd>Sirve para describir cada campo.</dd>
+
+<dt>input</dt>
+<dd>Permite ingresar información.</dd>
+
+<dt>textarea</dt>
+<dd>Campo para escribir textos largos.</dd>
+
+<dt>select</dt>
+<dd>Lista desplegable de opciones.</dd>
+
+<dt>option</dt>
+<dd>Es cada opción dentro del select.</dd>
+
+<dt>button</dt>
+<dd>Botón para realizar acciones.</dd>
+
+<dt>fieldset</dt>
+<dd>Agrupa campos dentro de un recuadro.</dd>
+
+<dt>legend</dt>
+<dd>Título del grupo de campos.</dd>
+
+</dl>
+
+</section>
+
+<article id="formularios">
+
+<h2>Formularios en HTML</h2>
+
+<p>Los formularios permiten recoger información de los usuarios. Se utilizan para registros, contactos o inicios de sesión.</p>
+
+<h3>Ejemplo de formulario</h3>
+
+<fieldset>
+
+<legend>Formulario de registro</legend>
+
+<form>
+
+<p>
+<label for="nombre">Nombre completo</label>
+<input type="text" id="nombre" placeholder="Escribe tu nombre">
+</p>
+
+<p>
+<label for="email">Correo electrónico</label>
+<input type="email" id="email" placeholder="correo@email.com">
+</p>
+
+<p>
+<label for="contrasena">Contraseña</label>
+<input type="password" id="contrasena">
+</p>
+
+<p>
+<label for="edad">Edad</label>
+<input type="number" id="edad" min="18" max="120">
+</p>
+
+<p>
+<label for="fecha">Fecha de nacimiento</label>
+<input type="date" id="fecha">
+</p>
+
+<p>
+<strong>Género</strong><br>
+
+<label><input type="radio" name="genero"> Masculino</label><br>
+<label><input type="radio" name="genero"> Femenino</label><br>
+<label><input type="radio" name="genero"> Prefiero no decir</label>
+
+</p>
+
+<p>
+<strong>Intereses</strong><br>
+
+<label><input type="checkbox"> HTML</label><br>
+<label><input type="checkbox"> CSS</label><br>
+<label><input type="checkbox"> JavaScript</label><br>
+<label><input type="checkbox"> Python</label>
+
+</p>
+
+<p>
+<label for="comentario">Comentarios</label>
+<textarea id="comentario" rows="4"></textarea>
+</p>
+
+<p>
+<label for="pais">País</label>
+<select id="pais">
+
+<option>Selecciona un país</option>
+<option>España</option>
+<option>México</option>
+<option>Argentina</option>
+<option>Colombia</option>
+
+</select>
+</p>
+
+<p>
+<label for="archivo">Subir foto</label>
+<input type="file" id="archivo">
+</p>
+
+<button type="submit">Enviar formulario</button>
+<button type="reset">Limpiar formulario</button>
+
+</form>
+
+</fieldset>
+
+</article>
+
+</main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

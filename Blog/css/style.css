@@ -1,0 +1,304 @@
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+font-family: Arial, sans-serif;
+line-height:1.6;
+background:#f4f6f8;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:#4a8bc2;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:28px;
+}
+
+/* NAV */
+
+nav{
+background:#3c6f9c;
+position:sticky;
+top:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:5px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:8px 12px;
+display:block;
+border-radius:4px;
+}
+
+nav a:hover{
+background:#5c9bcf;
+}
+
+/* MAIN */
+
+main{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+/* SECCIONES */
+
+section, article{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+h2{
+color:#004E89;
+margin-bottom:10px;
+}
+
+h3{
+margin-top:15px;
+margin-bottom:5px;
+color:#2c3e50;
+}
+
+/* LISTAS */
+
+ul,ol{
+margin-left:25px;
+margin-bottom:10px;
+}
+
+li{
+margin-bottom:5px;
+}
+
+/* TABLAS */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin:20px 0;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:10px;
+text-align:left;
+}
+
+thead{
+background:#004E89;
+color:white;
+}
+
+tbody tr:nth-child(even){
+background:#f2f2f2;
+}
+
+/* FORMULARIOS */
+
+form{
+background:#f8f9fa;
+padding:20px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+label{
+display:block;
+margin-top:10px;
+margin-bottom:5px;
+font-weight:bold;
+}
+
+input,textarea,select{
+width:100%;
+max-width:400px;
+padding:8px;
+border:1px solid #ccc;
+border-radius:4px;
+margin-bottom:10px;
+}
+
+button{
+background:#4a8bc2;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#3c6f9c;
+}
+
+/* MULTIMEDIA */
+
+img{
+max-width:100%;
+height:auto;
+margin:15px 0;
+border-radius:6px;
+}
+
+video, audio, iframe{
+max-width:100%;
+margin:15px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#4a8bc2;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+header h1{
+font-size:22px;
+}
+
+nav ul{
+flex-direction:column;
+align-items:center;
+}
+
+nav a{
+width:100%;
+text-align:center;
+}
+
+main{
+padding:15px;
+}
+
+section,article{
+padding:15px;
+}
+
+table{
+font-size:14px;
+}
+
+}
+/* TIPOS DE INPUT */
+
+section ul{
+background:#f8f9fa;
+padding:15px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+section ul li{
+margin-bottom:6px;
+}
+
+/* LISTA DE DEFINICIONES */
+
+dl{
+margin-top:10px;
+}
+
+dt{
+font-weight:bold;
+color:#004E89;
+margin-top:10px;
+}
+
+dd{
+margin-left:15px;
+margin-bottom:8px;
+}
+/* BOTON HAMBURGUESA */
+
+.menu-toggle{
+display:none; /* oculto en PC */
+background:#3c6f9c;
+color:white;
+border:none;
+font-size:22px;
+padding:10px;
+cursor:pointer;
+width:100%;
+}
+
+/* MENU NORMAL (pantalla grande) */
+
+.menu{
+display:flex;
+justify-content:center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+/* aparece el botón */
+.menu-toggle{
+display:block;
+}
+
+/* el menú se oculta */
+.menu{
+display:none;
+flex-direction:column;
+background:#3c6f9c;
+}
+
+/* cuando se active */
+.menu.activo{
+display:flex;
+}
+
+.menu li{
+text-align:center;
+border-top:1px solid rgba(255,255,255,0.2);
+}
+
+}
+
+
+
+
+video{
+transform: rotate(-90deg);
+width:300px;
+height:400px;
+display:block;
+margin:auto;
+}
